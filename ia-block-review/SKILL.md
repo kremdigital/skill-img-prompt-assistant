@@ -38,3 +38,8 @@ Use exactly these sections:
 - **Revised block** — the local replacement, when requested or useful.
 
 Do not append a full prompt, unrelated recommendations, generic quality packs, or new requirements. Distinguish official rules, provider contracts, vendor demonstrations, and practical heuristics.
+
+
+## Interactive tutorial
+
+- Open the [Prompt Academy tutorial repository](https://github.com/kremdigital/page-imggen-prompt-tuts) (private; access requires the appropriate GitHub permissions).

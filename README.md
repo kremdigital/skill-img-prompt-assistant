@@ -167,3 +167,9 @@ The validator reports warnings only. Python is optional, and prompt delivery doe
 See [`ia-image-prompt-assistant/references/source-map.md`](ia-image-prompt-assistant/references/source-map.md) for official documentation, archived OpenAI guidance, provider tutorials, comparison methodology, and Agent Skills compatibility references.
 
 The packages use only `name` and `description` frontmatter, relative Markdown resources, and optional standard Python. Host-specific discovery and invocation syntax depend on the installed client version.
+
+## Interactive tutorial
+
+The companion Prompt Academy tutorial is maintained in a separate private repository: https://github.com/kremdigital/page-imggen-prompt-tuts
+
+Access to the tutorial repository requires the appropriate GitHub permissions.

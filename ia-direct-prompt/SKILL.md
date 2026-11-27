@@ -54,3 +54,8 @@ Convert the supplied intent into one best submission-ready prompt per selected m
 Check intent fidelity, operation routing, reference roles, exact text, edit scope, preservation, transparency caveats, and parameter separation. Remove contradictions and unsupported claims.
 
 Optionally run [scripts/validate_prompt.py](scripts/validate_prompt.py) against a UTF-8 prompt file with `--model gpt-image-2`, `nano-banana-2`, or `seedream-5-5`. Resolve the path relative to this SKILL.md. Warnings are advisory; never require installation or block delivery when Python is unavailable.
+
+
+## Interactive tutorial
+
+- Open the [Prompt Academy tutorial repository](https://github.com/kremdigital/page-imggen-prompt-tuts) (private; access requires the appropriate GitHub permissions).

@@ -90,3 +90,8 @@ For FAQ, use **rule → reason → practical fix → short example** when applic
 Check operation routing, intent fidelity, reference roles, exact text, composition, edit scope, preservation, transparency caveats, and parameter separation. Remove generic quality packs, unsupported guarantees, contradictory instructions, and accidental settings from the prompt.
 
 If Python is available and file execution is natural, optionally run [scripts/validate_prompt.py](scripts/validate_prompt.py) against a prompt file with `--model gpt-image-2`, `nano-banana-2`, or `seedream-5-5`. Resolve the path relative to this SKILL.md. The script supplies warnings only; never require installation or stop delivery when it is unavailable.
+
+
+## Interactive tutorial
+
+- Open the [Prompt Academy tutorial repository](https://github.com/kremdigital/page-imggen-prompt-tuts) (private; access requires the appropriate GitHub permissions).

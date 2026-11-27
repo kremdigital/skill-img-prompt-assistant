@@ -39,3 +39,8 @@ Answer the specific prompting question with actionable guidance. Do not generate
 - Do not treat quotes, `4K`, `16:9`, or `photorealistic` as substitutes for provider settings.
 - Treat 100-round edits, benchmark rankings, and quality claims as vendor-reported unless independently verified.
 - If FAQ interrupts a guided workflow, preserve the pending step and return to it after answering.
+
+
+## Interactive tutorial
+
+- Open the [Prompt Academy tutorial repository](https://github.com/kremdigital/page-imggen-prompt-tuts) (private; access requires the appropriate GitHub permissions).

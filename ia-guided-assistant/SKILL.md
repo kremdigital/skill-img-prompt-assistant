@@ -53,3 +53,8 @@ Guide the user from intent to a controlled prompt without losing state. Do not p
 Produce one best prompt per selected model. Default prompts to clear English while preserving requested languages and exact on-image text. Keep parameters in a separate note. Do not add generic quality packs or unsupported guarantees.
 
 Optionally run [scripts/validate_prompt.py](scripts/validate_prompt.py) against the final prompt file with the appropriate `--model`. Resolve the path relative to this SKILL.md; warnings are advisory and Python is optional.
+
+
+## Interactive tutorial
+
+- Open the [Prompt Academy tutorial repository](https://github.com/kremdigital/page-imggen-prompt-tuts) (private; access requires the appropriate GitHub permissions).
