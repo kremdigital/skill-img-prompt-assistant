@@ -1,0 +1,5 @@
+app/
+.tmp/
+.DS_Store
+Thumbs.db
+*.log
